@@ -1,0 +1,8 @@
+{
+  "name": "pulse-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node build.mjs --serve", "build": "node build.mjs" },
+  "devDependencies": { "esbuild": "0.28.2" }
+}
