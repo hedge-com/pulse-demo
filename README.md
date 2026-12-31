@@ -10,9 +10,11 @@
 |---|---|---|---|
 | ![](screens/390-light-home.png) | ![](screens/390-light-fin.png) | ![](screens/390-light-social.png) | ![](screens/390-dark-tasks.png) |
 
-## Посмотреть без установки
+## Посмотреть
 
-Открой раздел [Releases](../../releases/latest), скачай `pulse-demo-site.zip`, распакуй и открой двойным щелчком `index.html`.
+**[Открыть живое демо](https://hedge-com.github.io/pulse-demo/)**, на компьютере или телефоне, установка не нужна.
+
+Без интернета: в разделе [Releases](../../releases/latest) лежит `pulse-demo-site.zip`, внутри `index.html`, он открывается двойным щелчком.
 
 ## Что внутри
 
@@ -67,8 +69,11 @@ npm run build    # готовая страница в папке site/
 
 ## Как прислать правки
 
+1. Нажми **Fork** вверху страницы: появится твоя копия репозитория.
+2. Скачай её и сделай правки в отдельной ветке:
+
 ```bash
-git clone https://github.com/hedge-com/pulse-demo.git
+git clone https://github.com/ТВОЙ_ЛОГИН/pulse-demo.git
 cd pulse-demo
 git checkout -b my-changes
 # правки
@@ -77,7 +82,9 @@ git commit -m "Что поменял и на каком экране"
 git push -u origin my-changes
 ```
 
-Потом на странице репозитория нажми **Compare & pull request**, опиши правку парой строк и приложи снимки «было» и «стало». ИИ-агент (Claude Code, Codex, Cursor) сделает эти шаги сам, если попросить.
+3. На GitHub нажми **Compare & pull request**, опиши правку парой строк и приложи снимки «было» и «стало».
+
+ИИ-агент (Claude Code, Codex, Cursor) сделает эти шаги сам, если попросить. Когда правку примут, живое демо обновится само.
 
 ## Устройство
 
